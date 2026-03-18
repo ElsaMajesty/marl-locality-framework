@@ -108,13 +108,37 @@ The spectral condition ρ(H^π) < 1 is:
 2. **Scalability**: Block-coordinate updates enable scaling to large agent populations
 3. **Flexibility**: Can handle varying degrees of environment coupling
 
-## Paper Reference
+## Additional Implementation: LEAFE Framework
 
+This repository also includes an implementation of **LEAFE** (Learning Feedback-Grounded Agency from Reflective Experience) from arXiv:2603.16843.
+
+### LEAFE Components
+
+1. **FeedbackSummarizer**: Extracts actionable experience from failed trajectories
+2. **ReflectiveExplorer**: Backtracks to decision points and explores alternatives
+3. **ExperienceDistiller**: Distills experiences into model via SFT
+4. **LEAFEFramework**: Main training loop optimizing Pass@k
+
+See `README_LEAFE.md` for detailed documentation.
+
+## Paper References
+
+### MARL Locality
 ```bibtex
 @article{chakraborty2026locality,
   title={A Unified Framework for Locality in Scalable MARL},
   author={Chakraborty, Sourav and Rege, Amit Kiran and Monteleoni, Claire and Chen, Lijun},
   journal={arXiv preprint arXiv:2602.16966},
+  year={2026}
+}
+```
+
+### LEAFE
+```bibtex
+@article{ge2026leafe,
+  title={Internalizing Agency from Reflective Experience},
+  author={Ge, Rui and Fu, Yichao and Qian, Yuyang and Su, Junda and Zhao, Yiming and Zhao, Peng and Zhang, Hao},
+  journal={arXiv preprint arXiv:2603.16843},
   year={2026}
 }
 ```
